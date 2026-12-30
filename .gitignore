@@ -1,0 +1,15 @@
+build/
+inputs/
+runtime/
+tools/
+.cache/
+node_modules/
+*.img
+*.apk
+*.ko
+*.exe
+*.zip
+*.tar.gz
+*.log
+.env
+.env.*
